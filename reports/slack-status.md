@@ -1,6 +1,6 @@
 # Hermes Slack 연결 상태 리포트
 
-- 생성 시각: 2026-05-28T13:49:18+09:00
+- 생성 시각: 2026-06-08T09:00:51+09:00
 - 전체 판정: 정상
 
 ## 점검 결과
@@ -20,6 +20,17 @@
 ## Gateway status 출력
 
 ```text
+Exception in thread Thread-4 (_readerthread):
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\threading.py", line 1045, in _bootstrap_inner
+    self.run()
+  File "C:\Users\user\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\threading.py", line 982, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\user\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\subprocess.py", line 1599, in _readerthread
+    buffer.append(fh.read())
+                  ^^^^^^^^^
+  File "<frozen codecs>", line 322, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xbf in position 0: invalid start byte
 Exception in thread Thread-6 (_readerthread):
 Traceback (most recent call last):
   File "C:\Users\user\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\threading.py", line 1045, in _bootstrap_inner
@@ -31,17 +42,6 @@ Traceback (most recent call last):
                   ^^^^^^^^^
   File "<frozen codecs>", line 322, in decode
 UnicodeDecodeError: 'utf-8' codec can't decode byte 0xbf in position 0: invalid start byte
-Exception in thread Thread-8 (_readerthread):
-Traceback (most recent call last):
-  File "C:\Users\user\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\threading.py", line 1045, in _bootstrap_inner
-    self.run()
-  File "C:\Users\user\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\threading.py", line 982, in run
-    self._target(*self._args, **self._kwargs)
-  File "C:\Users\user\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\subprocess.py", line 1599, in _readerthread
-    buffer.append(fh.read())
-                  ^^^^^^^^^
-  File "<frozen codecs>", line 322, in decode
-UnicodeDecodeError: 'utf-8' codec can't decode byte 0xbf in position 0: invalid start byte
 ✓ Windows login item installed: C:\Users\user\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Hermes_Gateway.cmd
-✓ Gateway process running (PID: 37124)
+✓ Gateway process running (PID: 24340)
 ```
