@@ -1,6 +1,6 @@
 # Hermes Slack 연결 상태 리포트
 
-- 생성 시각: 2026-07-27T09:00:09+09:00
+- 생성 시각: 2026-08-10T09:00:33+09:00
 - 전체 판정: 정상
 
 ## 점검 결과
@@ -43,5 +43,5 @@ Traceback (most recent call last):
   File "<frozen codecs>", line 322, in decode
 UnicodeDecodeError: 'utf-8' codec can't decode byte 0xbf in position 0: invalid start byte
 ✓ Windows login item installed: C:\Users\user\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Hermes_Gateway.cmd
-✓ Gateway process running (PID: 2136)
+✓ Gateway process running (PID: 23408)
 ```
